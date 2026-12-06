@@ -52,3 +52,28 @@ CREATE TABLE exercises (
   weight_kg NUMERIC(6,2),
   order_index INTEGER DEFAULT 0
 );
+
+2. Запуск бэкенда
+Откройте терминал, перейдите в папку server и установите зависимости:
+
+bash
+cd server
+npm install
+В файле src/db.ts укажите ваш пароль от PostgreSQL в строке подключения.
+Запустите сервер:
+
+bash
+npm run dev
+Сервер запустится на http://localhost:3000.
+
+3. Запуск фронтенда
+Откройте второй терминал, перейдите в папку client и установите зависимости:
+
+bash
+cd client
+npm install
+Запустите клиент:
+
+bash
+npm run dev
+Приложение откроется по адресу http://localhost:5173.

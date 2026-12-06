@@ -52,7 +52,7 @@ CREATE TABLE exercises (
   weight_kg NUMERIC(6,2),
   order_index INTEGER DEFAULT 0
 );
-
+```
 2. Запуск бэкенда
 Откройте терминал, перейдите в папку server и установите зависимости:
 
